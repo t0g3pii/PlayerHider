@@ -1,0 +1,19 @@
+name: PlayerHider
+version: 1.0.0
+main: de.t0g3pii.playerhider.PlayerHiderPlugin
+api-version: '1.21'
+authors: [ "t0g3pii" ]
+description: Toggle visibility of other players via dye item.
+
+commands:
+  playerhider:
+    description: Give the PlayerHider toggle item
+    usage: /<command>
+    aliases: [ ph ]
+    permission: playerhider.use
+
+permissions:
+  playerhider.use:
+    description: Allows using PlayerHider
+    default: true
+
